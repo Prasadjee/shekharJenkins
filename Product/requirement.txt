@@ -1,0 +1,82 @@
+Introductio to xUnit
+CICD Pipeline with Jenkins/Github Actions/DevOps/Dockers and Kubernetes
+Handson on SonarQube (for Testing)
+Case Study:
+Library Application need to be referenced in xUnit Application
+xUnit Application need to be referenced in Core API Application
+3. Writing Test Cases
+
+Naming conventions
+Writing test methods
+Assertions and verifications
+Assert.Equal, Assert.True, Assert.Throws, etc.
+Testing edge cases
+Testing exceptions
+
+🔁 4. Test Lifecycle Management
+
+Setup and teardown methods:
+SetUp, TearDown in NUnit
+@Before, @After in JUnit
+Dispose, constructors, and IClassFixture in xUnit.net
+Sharing context between tests
+
+🧱 5. Test Structure and Organization
+
+Organizing test files and classes
+Test naming best practices
+Grouping tests (test suites, categories, traits, etc.)
+
+📊 6. Assertions in Detail
+
+Common assertion types:
+Equality
+Boolean
+Null checks
+Collections
+Floating point tolerance
+Custom assertions
+
+🔄 7. Parameterized Tests (Data-Driven Testing)
+
+Theories vs. Facts (in xUnit.net)
+[TestCase] (in NUnit)
+[DataRow], [DataTestMethod] (in MSTest)
+Using InlineData, MemberData, and ClassData (in xUnit.net)
+
+🎭 8. Mocking and Stubbing
+
+Introduction to mocking
+Using mocking frameworks:
+Moq, FakeItEasy, NSubstitute for .NET
+unittest.mock for Python
+Mockito for Java
+Dependency injection in testing
+Verifying interactions
+
+🧪 9. Test Fixtures & Shared Context
+
+Class and Collection fixtures in xUnit.net
+One-time setup and teardown
+Reusing setup logic
+⚠️ 10. Handling Exceptions and Edge Cases
+
+Testing exception handling
+Using Assert.Throws, ExpectedException, etc.
+Testing invalid inputs
+
+🚀 11. Test Execution & Runners
+
+Using command-line test runners
+Integration with IDEs (Visual Studio, IntelliJ, VS Code)
+Running tests in CI/CD pipelines (e.g., GitHub Actions, Azure DevOps)
+
+📈 12. Test Reporting and Coverage
+
+Generating test reports (HTML, XML)
+Integrating with coverage tools:
+Coverlet, OpenCover, dotCover (for .NET)
+Jacoco (for Java)
+Coverage.py (for Python)
+
+Analyzing coverage metrics

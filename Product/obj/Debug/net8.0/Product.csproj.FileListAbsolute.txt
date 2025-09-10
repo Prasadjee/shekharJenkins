@@ -1,0 +1,11 @@
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\bin\Debug\net8.0\Product.deps.json
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\bin\Debug\net8.0\Product.dll
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\bin\Debug\net8.0\Product.pdb
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.GeneratedMSBuildEditorConfig.editorconfig
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.AssemblyInfoInputs.cache
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.AssemblyInfo.cs
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.csproj.CoreCompileInputs.cache
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.dll
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\refint\Product.dll
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.pdb
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\ref\Product.dll
