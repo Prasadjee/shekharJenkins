@@ -1,0 +1,13 @@
+Case Study-1:
+.NET Core + xUnit + Consolte + Dockerize + github + Jenkins= CI + CD (localhost)
+
+Case Study-2:
+.NET Core + xUnit + EFCore + Azure DB + github + github Actions + Azure Webapp= CI + CD (localhost)
+
+Case Study-3:
+.NET Core + xUnit + EFCore + Azure DB + github + Azure DevOps+ Azure Webapp= CI + CD (localhost)
+
+Case Study-3:
+Azure Service.
+
+

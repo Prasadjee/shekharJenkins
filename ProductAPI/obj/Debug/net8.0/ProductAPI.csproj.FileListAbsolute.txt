@@ -33,3 +33,4 @@ D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\ProductAPI\obj\Debug\net8.0\Prod
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\ProductAPI\obj\Debug\net8.0\ref\ProductAPI.dll
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\ProductAPI\bin\Debug\net8.0\Product.dll
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\ProductAPI\bin\Debug\net8.0\Product.pdb
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\ProductAPI\obj\Debug\net8.0\ProductAPI.sourcelink.json

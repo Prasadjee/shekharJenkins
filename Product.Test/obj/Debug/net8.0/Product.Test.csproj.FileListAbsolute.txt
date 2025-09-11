@@ -112,3 +112,4 @@ D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product.Test\obj\Debug\net8.0\Pr
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product.Test\obj\Debug\net8.0\ref\Product.Test.dll
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product.Test\bin\Debug\net8.0\Product.dll
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product.Test\bin\Debug\net8.0\Product.pdb
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product.Test\obj\Debug\net8.0\Product.Test.sourcelink.json

@@ -9,3 +9,4 @@ D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\refint\Product.dll
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.pdb
 D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\ref\Product.dll
+D:\TUTORIAL-2025\CoreWithJinkinsCode\SampleCode\Product\obj\Debug\net8.0\Product.sourcelink.json
